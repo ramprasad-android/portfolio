@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#252719">
+<meta name="description" content="Ramprasad Ranganathan — Senior Android Engineer with 15+ years of experience across Android, automotive, embedded, web and backend technologies.">
+<title>Ramprasad Ranganathan | Senior Android &amp; Backend Engineer</title>
+<style>
+:root{--bg:#f4f6fb;--paper:#fff;--ink:#171c2b;--muted:#596579;--line:#dce3ef;--blue:#3157c8;--blue2:#6750a4;--soft:#e8edff;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.topbar{height:70px;position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topbar-inner{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-size:20px;font-weight:850;letter-spacing:-.06em}.brand span{color:var(--blue)}.nav{display:flex;gap:24px;align-items:center}.nav a{font-size:12px;font-weight:750;letter-spacing:.07em;color:#52617a}.nav a:hover{color:var(--blue)}.nav .nav-cta{padding:9px 14px;border:1px solid #c8dce9;border-radius:7px;color:var(--blue)}.menu{display:none;border:0;background:transparent;color:var(--ink);font-size:25px}
+/* First page: one compact profile overview */
+.profile-page{min-height:calc(100vh - 70px);padding:44px 0 54px;background:radial-gradient(circle at 92% 8%,#e7f2fb 0,transparent 28%),var(--bg)}.intro{display:grid;grid-template-columns:190px 1fr;gap:34px;align-items:center;padding:30px;background:linear-gradient(135deg,#eef1ff 0%,#f8f9ff 55%,#e8f3fa 100%);border:1px solid #dfe4f4;border-radius:30px;box-shadow:0 12px 36px rgba(36,48,92,.08)}.kicker,.eyebrow{font:700 10px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--blue)}.intro h1{font-size:clamp(44px,6vw,72px);letter-spacing:-.065em;line-height:1.08;margin:10px 0 7px}.role{font-size:25px;font-weight:750;color:#394b78;margin:0 0 16px}.summary{max-width:850px;color:var(--muted);font-size:18px;margin:0}.portrait{width:176px;height:176px;border-radius:28px;padding:6px;background:white;border:1px solid #d7dff2;box-shadow:0 12px 35px rgba(31,52,110,.16);margin:auto}.portrait img{display:block;width:100%;height:100%;border-radius:22px;object-fit:cover;object-position:center 24%}.profile-contact{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:flex-start;text-align:left}.profile-contact a{font-size:14px;font-weight:750;color:#41536e;overflow-wrap:anywhere}.profile-contact a:hover{color:var(--blue)}
+.quick-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:20px 0}.fact{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 4px 16px rgba(35,48,85,.045)}.fact strong{display:block;font-size:27px;line-height:1.2;letter-spacing:-.04em}.fact span{display:block;color:var(--muted);font-size:13px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+.details-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:14px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:24px 26px;box-shadow:0 6px 22px rgba(35,48,85,.055)}.panel h2{font-size:18px;margin:0 0 13px;letter-spacing:-.02em}.about-text{font-size:16px;color:var(--muted);margin:0}.skill-groups{display:grid;gap:12px}.skill-group h3{font-size:15px;margin:0 0 7px;color:#40516b}.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{font-size:14px;color:#425671;background:#f4f7fb;border:1px solid #e5ebf3;border-radius:5px;padding:4px 8px}.career{display:grid;gap:13px}.career-item{display:grid;grid-template-columns:1fr auto;gap:12px;padding-left:12px;border-left:2px solid #c8dfed}.career-item h3{font-size:16px;margin:0}.career-item .company{font-size:14px;color:var(--blue);font-weight:750}.career-item p{font-size:14px;color:var(--muted);margin:4px 0 0}.career-item time{font:10px ui-monospace,monospace;color:#7b899d;white-space:nowrap}.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.edu-line{font-size:14px;color:var(--muted);margin:0}.edu-line b{display:block;color:var(--ink);font-size:15px}.contact-list{display:flex;flex-wrap:wrap;gap:9px 18px}.contact-list a{font-size:11px;font-weight:700;color:#41536e}.contact-list a:hover{color:var(--blue)}.profile-footer{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-top:20px;color:#8190a5;font:10px ui-monospace,monospace}.projects-jump{color:var(--blue);font-weight:800}
+/* Second page: auto-moving project screenshot rail */
+.projects-page{min-height:100vh;padding:72px 0 60px;background:#f7f8fc;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;overflow:hidden}.projects-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}.projects-head h2{font-size:clamp(30px,4.5vw,46px);letter-spacing:-.06em;line-height:1.1;margin:8px 0 0}.projects-head p{max-width:420px;color:var(--muted);font-size:12px;margin:0}.gallery-shell{position:relative;width:100%;padding:0 52px}.marquee{overflow-x:auto;overflow-y:hidden;width:100%;padding:8px 2px 22px;scroll-behavior:smooth;scroll-snap-type:x mandatory;scrollbar-width:thin}.track{display:flex;gap:18px;width:max-content;will-change:auto}.project{scroll-snap-align:start}.gallery-arrow{position:absolute;top:43%;z-index:3;width:42px;height:42px;border:1px solid #d8e3ee;border-radius:50%;background:#fff;color:#087eae;box-shadow:0 5px 18px rgba(30,55,90,.16);font-size:18px;cursor:pointer;display:grid;place-items:center}.gallery-arrow:hover{background:#087eae;color:white}.gallery-arrow.left{left:8px}.gallery-arrow.right{right:8px}.project{width:300px;flex:0 0 300px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 9px 28px rgba(30,55,90,.09)}.shot{height:360px;background:#edf2f8;position:relative;overflow:hidden}.shot img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in;object-position:center;background:#f0f3f8}.shot .kind{position:absolute;left:11px;top:11px;background:rgba(255,255,255,.94);border:1px solid #e1e7ef;border-radius:5px;padding:5px 8px;font:9px ui-monospace,monospace;color:#42536d}.project-info{padding:15px 17px}.project-info h3{font-size:16px;margin:0 0 5px}.project-info p{font-size:11px;line-height:1.55;color:var(--muted);margin:0}.project-info .stack{margin-top:9px;color:var(--blue);font:9px ui-monospace,monospace;letter-spacing:.04em}.gallery-hint{font-size:10px;color:#8996a9;text-align:center;margin:7px 0 0}.project-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:30px}.project-bottom a{font-size:11px;font-weight:800;color:var(--blue)}.project-bottom span{font:10px ui-monospace,monospace;color:#8996a9}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,16,30,.92);display:none;align-items:center;justify-content:center;padding:30px}.lightbox.open{display:flex}.lightbox img{max-width:min(94vw,1500px);max-height:88vh;object-fit:contain}.lightbox-close{position:absolute;top:18px;right:24px;border:0;background:transparent;color:#fff;font-size:38px;cursor:pointer}.lightbox-caption{position:absolute;bottom:14px;color:#fff;font-size:13px}.gallery-hint{font-size:12px}
+@media(max-width:850px){.quick-facts{grid-template-columns:repeat(2,1fr)}.details-grid{grid-template-columns:1fr}.intro{grid-template-columns:160px 1fr;gap:22px}.portrait{width:146px;height:146px}.projects-page{padding:60px 0}.shot{height:320px}}
+@media(max-width:620px){.wrap{width:calc(100% - 32px)}.topbar{height:62px}.nav{display:none;position:absolute;top:62px;left:0;right:0;background:#fff;padding:17px 20px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}.nav.open{display:flex}.menu{display:block}.profile-page{padding:25px 0 35px}.intro{grid-template-columns:1fr;gap:18px;padding:22px;border-radius:24px;text-align:center}.intro h1{font-size:clamp(34px,8vw,48px)}.role{font-size:20px}.summary{font-size:16px}.portrait{width:132px;height:132px;padding:5px}.profile-contact{justify-content:center;gap:9px 14px}.profile-contact a{font-size:13px}.quick-facts{gap:8px;padding:14px 0}.fact{padding:11px}.fact strong{font-size:21px}.fact span{font-size:11px}.panel{padding:16px}.bottom-grid{grid-template-columns:1fr}.career-item{grid-template-columns:1fr}.career-item time{grid-row:1}.projects-page{min-height:calc(100vh - 62px);padding:48px 0}.projects-head{display:block}.projects-head p{margin-top:12px}.gallery-shell{padding:0 38px}.gallery-arrow{width:34px;height:34px}.gallery-arrow.left{left:2px}.gallery-arrow.right{right:2px}.project{width:260px;flex-basis:260px}.shot{height:300px}.project-bottom{margin-top:22px}.profile-footer{align-items:flex-start;flex-direction:column}}
+
+/* Modern portfolio visual direction inspired by Dream Programming */
+:root{--bg:#f5f7ff;--paper:#fff;--ink:#111936;--muted:#65708a;--line:#e4e8f5;--blue:#635bff;--blue2:#8b5cf6;--soft:#eeedff;--max:1220px}
+body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.topbar{background:rgba(15,20,48,.94);border-bottom:1px solid rgba(255,255,255,.1)}
+.brand{color:#fff}.brand span{color:#8b7bff}.nav a{color:#d5d9f2}.nav a:hover{color:#a99fff}.menu{color:#fff}
+.profile-page{position:relative;isolation:isolate;background:radial-gradient(ellipse at 12% 8%,rgba(99,91,255,.13),transparent 34%),radial-gradient(ellipse at 92% 55%,rgba(25,190,220,.12),transparent 28%),#f5f7ff;padding-top:54px}
+.profile-page:before{content:"";position:absolute;z-index:-1;inset:0;background-image:radial-gradient(#b9c2ed 1px,transparent 1px);background-size:25px 25px;opacity:.22;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+.intro{position:relative;overflow:hidden;grid-template-columns:205px 1fr;padding:42px;background:linear-gradient(118deg,#111936 0%,#25245c 58%,#4f46a5 100%);border:1px solid rgba(255,255,255,.16);border-radius:32px;box-shadow:0 24px 65px rgba(28,30,82,.2);color:#fff}
+.intro:after{content:"";position:absolute;width:390px;height:390px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-110px;top:-185px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025);pointer-events:none}
+.portrait{position:relative;z-index:1;width:184px;height:184px;border-radius:50%;padding:7px;background:linear-gradient(135deg,#a99fff,#43d8e8);border:0;box-shadow:0 15px 38px rgba(0,0,0,.28)}.portrait img{border-radius:50%;object-position:center 24%}
+.intro h1{position:relative;z-index:1;color:#fff}.role{position:relative;z-index:1;color:#b9b4ff}.summary{position:relative;z-index:1;color:#e0e4ff}.profile-contact{position:relative;z-index:1}.profile-contact a{color:#e4e7ff}.profile-contact a:hover{color:#72e4f1}
+.hero-tech{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.hero-tech span{padding:6px 11px;border-radius:30px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.19);color:#e7e6ff;font:700 10px/1.2 ui-monospace,monospace;letter-spacing:.08em}
+.quick-facts{gap:16px;padding:24px 0}.fact,.panel{border:1px solid #e6e9f5;border-radius:22px;box-shadow:0 10px 30px rgba(33,43,92,.055)}.fact{position:relative;overflow:hidden;padding:23px 24px}.fact:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(#635bff,#25c6d9)}.fact strong{color:#27245e;font-size:30px}.fact span{color:#707a97;letter-spacing:.07em}
+.details-grid{gap:18px}.panel{padding:27px 29px}.panel h2{font-size:21px;color:#1c2450}.skill-group h3{color:#3f4771}.tag{background:#f1f0ff;border-color:#e4e1ff;color:#5146a5;border-radius:30px;padding:6px 11px}.career-item{border-left-color:#b9b3ff}.career-item .company{color:#635bff}.career-item time{color:#8992ac}.bottom-grid{gap:18px;margin-top:18px}.education-panel{background:linear-gradient(135deg,#fff,#f4f3ff)}
+.projects-page{position:relative;background:linear-gradient(180deg,#10152f 0%,#171d40 100%);border:0;color:#fff;padding:90px 0 75px}.projects-page:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 20%,rgba(99,91,255,.25),transparent 27%),radial-gradient(circle at 90% 70%,rgba(30,195,218,.13),transparent 24%);pointer-events:none}.projects-page>.wrap,.gallery-shell{position:relative;z-index:1}.projects-head h2{color:#fff;font-size:clamp(36px,5vw,54px)}.projects-head p{color:#b8c0e3}.eyebrow{color:#9f96ff}.project{border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:0 18px 42px rgba(0,0,0,.2);transition:transform .25s,box-shadow .25s}.project:hover{transform:translateY(-7px);box-shadow:0 25px 50px rgba(0,0,0,.28)}.shot{background:#e8eaf5}.shot img{background:#eef0f8}.project-info{background:#fff}.project-info .stack{color:#635bff}.gallery-arrow{border:0;background:#fff;color:#635bff}.gallery-arrow:hover{background:#635bff;color:#fff}.gallery-hint{color:#9ca7d0}.project-bottom a{color:#a99fff}.project-bottom span{color:#9ca7d0}
+.lightbox{background:rgba(7,10,28,.96)}
+footer{background:#0d1229!important;border-color:rgba(255,255,255,.1)!important;color:#9ba5cf!important}
+@media(max-width:620px){.nav{background:#111936;border-color:rgba(255,255,255,.12)}.intro{padding:25px 20px}.portrait{width:142px;height:142px}.projects-page{padding:62px 0}.fact strong{font-size:24px}}
+
+/* Warm editorial portfolio theme: cream, forest and terracotta */
+:root{--bg:#f5f1e9;--paper:#fffdf8;--ink:#202a24;--muted:#69746c;--line:#e5ded2;--blue:#b45b3e;--blue2:#d18a58;--soft:#f5e6da;--max:1240px}
+body{background:#f5f1e9;color:#202a24}
+.topbar{background:rgba(31,43,36,.96);border-color:rgba(255,255,255,.12)}
+.brand{color:#fff}.brand span{color:#df9a70}.nav a{color:#e7e4d9}.nav a:hover{color:#e5a27b}.menu{color:#fff}
+.profile-page{background:radial-gradient(ellipse at 10% 6%,rgba(180,91,62,.14),transparent 32%),radial-gradient(ellipse at 90% 65%,rgba(78,112,83,.13),transparent 30%),#f5f1e9}
+.profile-page:before{background-image:radial-gradient(#c9b9a7 0.7px,transparent .7px);background-size:22px 22px;opacity:.25}
+.intro{background:linear-gradient(125deg,#fffdf8 0%,#f4e9dd 58%,#e8eee5 100%);border-color:#e6d9ca;box-shadow:0 20px 55px rgba(54,43,32,.09)}
+.eyebrow,.kicker{color:#b45b3e}.role{color:#46644c}.portrait{background:#fffdf8;border-color:#e5d4c4;box-shadow:0 14px 38px rgba(67,47,33,.17)}
+.profile-contact a{color:#53665a}.profile-contact a:hover{color:#b45b3e}
+.fact,.panel{background:#fffdf8;border-color:#e7ded2;box-shadow:0 10px 28px rgba(54,43,32,.055)}
+.fact:before{background:linear-gradient(#b45b3e,#d69a69)}.fact strong{color:#2e4937}.panel h2{color:#263b2d}.skill-group h3{color:#52664f}
+.tag{background:#f6eee5;border-color:#ead9ca;color:#8f4d35}.career-item{border-left-color:#d7a184}.career-item .company{color:#a65339}.education-panel{background:linear-gradient(135deg,#fffdf8,#f0eee4)}
+.projects-page{background:linear-gradient(180deg,#263b30 0%,#1f3027 100%);border:0;color:#fff;padding:88px 0 58px}
+.projects-page:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 12% 20%,rgba(216,145,103,.19),transparent 26%),radial-gradient(circle at 88% 70%,rgba(151,174,135,.15),transparent 25%)}
+.projects-page>.wrap,.gallery-shell{position:relative;z-index:1}.projects-head h2{color:#fff;font-size:clamp(36px,5vw,54px)}.projects-head p{color:#d6ddd2}.eyebrow{color:#e2a27e}
+.project{width:390px;flex:0 0 390px;background:#fffdf8;border:1px solid rgba(255,255,255,.15);border-radius:22px;box-shadow:0 18px 42px rgba(0,0,0,.22);transition:transform .25s,box-shadow .25s}
+.project:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.project-cover{position:relative;padding:14px;background:#eee8dc}.project-images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-height:360px;overflow:auto;scrollbar-width:thin}
+.project-images img{display:block;width:100%;height:155px;object-fit:contain;background:#f8f7f2;border:1px solid #e3ded4;border-radius:9px;cursor:zoom-in;transition:transform .2s}.project-images img:hover{transform:scale(1.035)}
+.kind{position:absolute;left:23px;top:22px;background:rgba(36,55,43,.9);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:6px 10px;color:#fff;font:9px ui-monospace,monospace}
+.project-info{padding:17px 19px 19px}.project-info h3{font-size:19px;color:#263b30}.project-info p{font-size:13px;line-height:1.6;color:#69746c}.project-info .stack{color:#a65339;font-size:10px}.image-count{display:inline-block;margin-top:10px;color:#7b857b;font:10px ui-monospace,monospace;letter-spacing:.08em}
+.gallery-arrow{border:1px solid #d9cbbd;color:#a65339}.gallery-arrow:hover{background:#b45b3e;color:#fff}.project-bottom a{color:#efb18e}.project-bottom span{color:#c4d0c4}
+.site-footer{background:#192920;color:#d7ded5;padding:28px 0;border-top:1px solid rgba(255,255,255,.12)}.site-footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.site-footer span{font:10px ui-monospace,monospace;letter-spacing:.06em}.footer-portfolio{font-size:12px;font-weight:850;letter-spacing:.08em;color:#f0ad88}
+.lightbox{background:rgba(16,27,21,.95)}
+@media(max-width:850px){.project{width:350px;flex-basis:350px}.project-images img{height:135px}}
+@media(max-width:620px){.nav{background:#1f3027;border-color:rgba(255,255,255,.15)}.project{width:290px;flex-basis:290px}.project-images{grid-template-columns:repeat(2,minmax(0,1fr));max-height:320px}.project-images img{height:140px}.projects-page{padding:58px 0}.site-footer .wrap{align-items:flex-start;flex-direction:column}}
+
+
+/* Contrast and accessibility refinements */
+.intro h1{color:#20372a!important;text-shadow:none!important}
+.intro .role{color:#42664b!important}
+.intro .summary{color:#46584b!important}
+.intro .profile-contact a{color:#405b49!important}
+.intro .profile-contact a:hover{color:#a65339!important}
+.intro .hero-tech span{background:#e9eee5;border-color:#d5dfd2;color:#36523d}
+.intro:after{border-color:rgba(70,100,75,.13);box-shadow:0 0 0 35px rgba(70,100,75,.035),0 0 0 75px rgba(70,100,75,.025)}
+.lightbox{padding:56px 76px}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:30px;line-height:1;cursor:pointer;display:grid;place-items:center;z-index:2}
+.lightbox-nav:hover{background:#b45b3e;border-color:#b45b3e}
+.lightbox-prev{left:20px}.lightbox-next{right:20px}
+.lightbox-close{z-index:3;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);line-height:1}
+.lightbox-counter{position:absolute;bottom:14px;right:24px;color:#e5e9e3;font:12px ui-monospace,monospace}
+@media(max-width:620px){.lightbox{padding:55px 12px 70px}.lightbox-nav{width:40px;height:40px;font-size:25px}.lightbox-prev{left:8px}.lightbox-next{right:8px}.lightbox img{max-width:88vw;max-height:78vh}.lightbox-caption{bottom:18px;left:55px;right:55px;text-align:center}.lightbox-counter{bottom:2px;right:12px}}
+
+
+/* Professional amber + graphite portfolio palette */
+:root{--bg:#f7f5ee;--paper:#fffefa;--ink:#252719;--muted:#64665b;--line:#e6e1d2;--blue:#a87516;--blue2:#d6a83f;--soft:#f7edcf}
+body{background:#f7f5ee;color:#252719}
+.topbar{background:rgba(37,39,25,.97);border-bottom:1px solid rgba(255,255,255,.12)}
+.brand,.brand span{color:#f1c75b}.nav a{color:#e7e3d5}.nav a:hover{color:#f1c75b}.nav .nav-cta{border-color:#b9984c;color:#f1c75b}
+.menu{color:#fff}
+.profile-page{background:radial-gradient(ellipse at 10% 8%,rgba(214,168,63,.18),transparent 32%),radial-gradient(ellipse at 90% 68%,rgba(123,132,87,.13),transparent 30%),#f7f5ee}
+.profile-page:before{background-image:radial-gradient(#c9bd9d .7px,transparent .7px);opacity:.23}
+.intro{background:linear-gradient(125deg,#fffefa 0%,#f8f0d9 58%,#ecefdf 100%);border-color:#e7ddc3;box-shadow:0 20px 55px rgba(54,49,31,.10)}
+.intro h1{color:#252719}.role{color:#725719}.summary{color:#55594d}.profile-contact a{color:#4e5546}.profile-contact a:hover{color:#9b6b0d}
+.eyebrow,.kicker{color:#9b6b0d}.portrait{background:linear-gradient(135deg,#f1c75b,#9ba47c);box-shadow:0 14px 38px rgba(67,58,30,.17)}
+.intro .hero-tech span{background:#f5edda;border-color:#e7d9b8;color:#67521d}
+.fact,.panel{background:#fffefa;border-color:#e6e0d0;box-shadow:0 10px 28px rgba(54,49,31,.055)}
+.fact:before{background:linear-gradient(#c18b20,#e4c45f)}.fact strong{color:#4b421f}.fact span{color:#6b6b5d}
+.panel h2{color:#303323}.skill-group h3{color:#555c43}.tag{background:#f7f1df;border-color:#e9dfc4;color:#655321}
+.career-item{border-left-color:#d9bd75}.career-item .company{color:#91620d}.career-item time{color:#85816e}
+.projects-page{background:linear-gradient(180deg,#292b20 0%,#202218 100%);color:#fff;border:0}
+.projects-page:before{background:radial-gradient(circle at 12% 20%,rgba(225,184,77,.20),transparent 27%),radial-gradient(circle at 90% 70%,rgba(151,164,112,.13),transparent 25%)}
+.projects-head h2{color:#fff}.projects-head p{color:#d2d0c4}.eyebrow{color:#e4bd52}
+.project{background:#fffefa;border-color:rgba(255,255,255,.16)}.project-info{background:#fffefa}.project-info h3{color:#292b20}.project-info p{color:#66685c}.project-info .stack{color:#9b6b0d}
+.gallery-arrow{border-color:#d9ca9f;color:#93650d}.gallery-arrow:hover{background:#b88719;color:#fff}.kind{background:rgba(44,46,32,.92)}
+.gallery-hint{color:#c9c6b8}.project-bottom a,.footer-portfolio{color:#f1cb62}.project-bottom span{color:#d0cdbf}
+.site-footer{background:#171910;color:#dedbcf;border-color:rgba(255,255,255,.12)}
+.lightbox{background:rgba(22,24,16,.96)}
+@media(max-width:620px){.nav{background:#252719;border-color:rgba(255,255,255,.14)}.intro{background:linear-gradient(145deg,#fffefa,#f5ecd4)}.projects-page{background:linear-gradient(180deg,#292b20,#202218)}}
+
+/* Refined professional palette: midnight navy, teal and ivory */
+:root{
+  --bg:#f3f6f7;--paper:#ffffff;--ink:#172b3a;--muted:#5c6d78;
+  --line:#dce5e8;--blue:#087f8c;--blue2:#19a6a0;--soft:#e5f2f1;--max:1240px;
+}
+body{background:var(--bg);color:var(--ink)}
+.topbar{background:rgba(20,39,53,.97);border-bottom:1px solid rgba(255,255,255,.1)}
+.brand{color:#fff}.brand span{color:#55c4bc}.nav a{color:#dbe7eb}.nav a:hover{color:#70d2c8}
+.nav .nav-cta{border-color:#438e94;color:#8ee0d7}.menu{color:#fff}
+.profile-page{background:radial-gradient(ellipse at 8% 7%,rgba(25,166,160,.13),transparent 32%),radial-gradient(ellipse at 92% 68%,rgba(75,119,145,.12),transparent 30%),#f3f6f7}
+.profile-page:before{background-image:radial-gradient(#9db8bd .7px,transparent .7px);background-size:23px 23px;opacity:.22}
+.intro{background:linear-gradient(125deg,#fff 0%,#f0f6f6 58%,#e7f0f3 100%);border:1px solid #d9e5e7;box-shadow:0 20px 55px rgba(24,52,67,.09)}
+.intro h1{color:#172f40!important;text-shadow:none!important}
+.intro .role{color:#087f8c!important}
+.intro .summary{color:#526570!important}
+.eyebrow,.kicker{color:#087f8c}
+.portrait{background:linear-gradient(135deg,#d7efeb,#cbdde5);border-color:#d2e2e5;box-shadow:0 14px 38px rgba(25,63,77,.16)}
+.intro .profile-contact a{color:#355463!important}.intro .profile-contact a:hover{color:#07838b!important}
+.intro .hero-tech span{background:#e6f2f1;border-color:#cfe4e2;color:#245b62}
+.fact,.panel{background:#fff;border-color:#dce6e8;box-shadow:0 10px 28px rgba(24,52,67,.055)}
+.fact:before{background:linear-gradient(#087f8c,#55c4bc)}.fact strong{color:#173e4b}.fact span{color:#63747d}
+.panel h2{color:#1c3949}.skill-group h3{color:#42606d}
+.tag{background:#edf5f5;border-color:#d9e8e8;color:#315b65}
+.career-item{border-left-color:#8fc9c5}.career-item .company{color:#087f8c}.career-item time{color:#71838b}
+.projects-page{position:relative;background:linear-gradient(180deg,#183344 0%,#142b3a 100%);color:#fff;border:0}
+.projects-page:before{background:radial-gradient(circle at 12% 20%,rgba(39,174,165,.18),transparent 27%),radial-gradient(circle at 90% 70%,rgba(99,153,177,.15),transparent 25%)}
+.projects-head h2{color:#fff}.projects-head p{color:#c4d4da}.eyebrow{color:#76d2c9}
+.project{background:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 42px rgba(0,0,0,.2)}
+.project:hover{box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.project-cover{background:#eaf1f2}.project-images img{background:#f5f8f8;border-color:#dce6e7}
+.project-info{background:#fff}.project-info h3{color:#1c3949}.project-info p{color:#5d6e77}.project-info .stack{color:#087f8c}
+.image-count{color:#71838b}.kind{background:rgba(22,55,70,.94);border-color:rgba(255,255,255,.28);color:#fff}
+.gallery-arrow{border-color:#c7dcdf;color:#087f8c}.gallery-arrow:hover{background:#087f8c;border-color:#087f8c;color:#fff}
+.gallery-hint{color:#b7cbd1}.project-bottom a,.footer-portfolio{color:#73d4ca}.project-bottom span{color:#c0d0d5}
+.site-footer{background:#102431;color:#d6e1e5;border-color:rgba(255,255,255,.1)}
+.lightbox{background:rgba(8,22,31,.97)}.lightbox-nav:hover{background:#087f8c;border-color:#087f8c}
+@media(max-width:620px){.nav{background:#142b3a;border-color:rgba(255,255,255,.14)}.intro{background:linear-gradient(145deg,#fff,#eaf3f4)}.projects-page{background:linear-gradient(180deg,#183344,#142b3a)}}
+
+/* Professional evergreen + sage theme */
+:root{--bg:#f5f7f2;--paper:#ffffff;--ink:#1b3028;--muted:#5d6f65;--line:#dce6dc;--blue:#287653;--blue2:#4f8f68;--soft:#e8f1e8;--max:1220px}
+body{background:#f5f7f2;color:#1b3028}
+.topbar{background:rgba(22,59,46,.97);border-bottom:1px solid rgba(255,255,255,.12)}
+.brand{color:#fff}.brand span{color:#a9d5b4}.nav a{color:#e1ece3}.nav a:hover{color:#b9dfbf}.nav .nav-cta{border-color:#76a987;color:#d5ebd8}.menu{color:#fff}
+.profile-page{background:radial-gradient(ellipse at 8% 8%,rgba(123,171,132,.18),transparent 34%),radial-gradient(ellipse at 92% 65%,rgba(194,211,177,.28),transparent 30%),#f5f7f2}
+.profile-page:before{background-image:radial-gradient(#9fbba2 1px,transparent 1px);opacity:.18}
+.intro{background:linear-gradient(125deg,#fff 0%,#f2f7ef 58%,#e6efe4 100%);border:1px solid #d8e5d7;box-shadow:0 20px 55px rgba(30,65,45,.09);color:#1b3028}
+.intro:after{border-color:rgba(40,100,65,.10);box-shadow:0 0 0 35px rgba(40,100,65,.025),0 0 0 75px rgba(40,100,65,.018)}
+.intro h1{color:#183d2d!important}.role{color:#34734f!important}.summary{color:#52665a!important}.kicker,.eyebrow{color:#34734f}
+.portrait{background:linear-gradient(135deg,#dcebdc,#b8d2bb);border:1px solid #d0e1d0;box-shadow:0 14px 38px rgba(34,75,48,.16)}
+.intro .profile-contact a{color:#355b45!important}.intro .profile-contact a:hover{color:#24764c!important}
+.intro .hero-tech span{background:#e5f0e5;border-color:#cbdccb;color:#28543a}
+.fact,.panel{background:#fff;border-color:#dce6dc;box-shadow:0 10px 28px rgba(30,65,45,.055)}
+.fact:before{background:linear-gradient(#287653,#8ab994)}.fact strong{color:#214d36}.fact span{color:#65776a}
+.panel h2{color:#203f2d}.skill-group h3{color:#46614d}.tag{background:#edf4ec;border-color:#d8e6d7;color:#345b40}
+.career-item{border-left-color:#9cbea0}.career-item .company{color:#287653}.career-item time{color:#788a7c}
+.contact-list a{color:#355b45}.contact-list a:hover{color:#287653}
+.projects-page{position:relative;background:linear-gradient(180deg,#1b4936 0%,#143b2c 100%);color:#fff;border:0}
+.projects-page:before{background:radial-gradient(circle at 12% 20%,rgba(132,185,139,.18),transparent 27%),radial-gradient(circle at 90% 70%,rgba(190,211,170,.12),transparent 25%)}
+.projects-head h2{color:#fff}.projects-head p{color:#d0dfd2}.eyebrow{color:#b5d9b7}
+.project{background:#fff;border:1px solid rgba(255,255,255,.18);box-shadow:0 18px 42px rgba(0,0,0,.2)}
+.project:hover{box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.project-cover{background:#edf3eb}.project-images img{background:#f6f8f4;border-color:#dce6da}
+.project-info{background:#fff}.project-info h3{color:#203f2d}.project-info p{color:#5e7062}.project-info .stack{color:#287653}
+.image-count{color:#718575}.kind{background:rgba(25,65,46,.94);border-color:rgba(255,255,255,.28);color:#fff}
+.gallery-arrow{border-color:#c9ddca;color:#287653}.gallery-arrow:hover{background:#287653;border-color:#287653;color:#fff}
+.gallery-hint{color:#c2d5c5}.project-bottom a,.footer-portfolio{color:#b9dfbd}.project-bottom span{color:#c8d9ca}
+.site-footer{background:#102f23;color:#dce9dd;border-color:rgba(255,255,255,.1)}
+.lightbox{background:rgba(10,27,19,.97)}.lightbox-nav:hover{background:#287653;border-color:#287653}
+@media(max-width:620px){.nav{background:#163b2e;border-color:rgba(255,255,255,.14)}.intro{background:linear-gradient(145deg,#fff,#e8f1e6)}.projects-page{background:linear-gradient(180deg,#1b4936,#143b2c)}}
+
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#profile">RR</a><nav class="nav" id="nav"><a href="#profile">PROFILE</a><a href="#projects">PROJECT PORTFOLIO</a></nav><button class="menu" id="menu" aria-label="Toggle navigation">☰</button></div></div>
+<main>
+<div class="profile-page" id="profile"><div class="wrap">
+  <div class="intro"><div><div class="portrait"><img src="assets/profile.png" alt="Ramprasad Ranganathan" loading="eager"></div></div><div><h1>Ramprasad Ranganathan</h1><p class="role">Senior Android &amp; Backend Engineer</p><div class="profile-contact"><a href="mailto:ramtrg@gmail.com">✉ ramtrg@gmail.com</a><a href="tel:+919597468283">☎ +91 95974 68283</a><a href="https://www.linkedin.com/in/rramprasad" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/rramprasad" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://stackoverflow.com/users/884079/ramprasad" target="_blank" rel="noreferrer">Stack Overflow ↗</a></div><p class="summary">15+ years of experience building applications across a wide variety of technologies and devices — from mobile, tablets, wearables and Google Glass to Android Automotive, web and backend platforms.</p><div class="hero-tech"><span>ANDROID</span><span>KOTLIN</span><span>JETPACK COMPOSE</span><span>AUTOMOTIVE</span><span>JAVA</span><span>BACKEND</span><span>SPRING BOOT</span></div></div></div>
+  <div class="quick-facts"><div class="fact"><strong>15+ years of</strong><span>Engineering experience</span></div><div class="fact"><strong>12+</strong><span>Enterprise projects</span></div><div class="fact"><strong>Multiple Domains</strong><span>Banking, Healthcare &amp; Automotive</span></div><div class="fact"><strong>Core Technologies</strong><span>AR, Camera, Location &amp; Bluetooth</span></div></div>
+  <div class="details-grid">
+    <div class="panel"><h2>Technical skills</h2><div class="skill-groups">
+      <div class="skill-group"><h3>Android development</h3><div class="tags"><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">Jetpack Compose</span><span class="tag">MVVM</span><span class="tag">Coroutines</span><span class="tag">Hilt</span><span class="tag">WorkManager</span></div></div>
+      <div class="skill-group"><h3>Automotive & device APIs</h3><div class="tags"><span class="tag">AOSP</span><span class="tag">Android Automotive HMI</span><span class="tag">Bluetooth</span><span class="tag">Camera API</span><span class="tag">Location API</span><span class="tag">Google Glass SDK</span><span class="tag">ARCore</span></div></div>
+      <div class="skill-group"><h3>Backend, cloud & tools</h3><div class="tags"><span class="tag">Spring Boot</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Retrofit</span><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">Git</span><span class="tag">Gerrit</span><span class="tag">Jira</span><span class="tag">Agile</span></div></div>
+    </div></div>
+    <div class="panel"><h2>Professional experience</h2><div class="career">
+      <div class="career-item"><div><h3>Specialist</h3><div class="company">Tata Elxsi · Bengaluru</div><p>Automotive HMI, AOSP CarLauncher stabilization, Spring Boot microservices; led a 5-member fleet-platform pod.</p></div><time>Feb 2023 – Present</time></div>
+      <div class="career-item"><div><h3>Senior Software Engineer III</h3><div class="company">Photon Interactive · Bengaluru</div><p>Healthcare Android apps using Kotlin, Jetpack Compose and ARCore; clean architecture, modularization and code reviews.</p></div><time>Sep 2020 – Feb 2023</time></div>
+      <div class="career-item"><div><h3>Technical Lead</h3><div class="company">Lakeba IT Solutions · Coimbatore</div><p>Led up to 6 developers, set coding standards and delivered enterprise mobile, wearable and web projects.</p></div><time>Nov 2014 – May 2020</time></div>
+      <div class="career-item"><div><h3>Senior Software Engineer</h3><div class="company">Innodea Infotech · Coimbatore</div><p>Android location-based applications, J2ME applications and web development.</p></div><time>Jan 2011 – Oct 2014</time></div>
+    </div></div>
+  </div>
+</div></div>
+<section class="projects-page" id="projects"><div class="wrap"><div class="projects-head"><div><h2>Projects Portfolio</h2></div></div></div>
+<div class="gallery-shell"><button class="gallery-arrow left" id="galleryPrev" aria-label="Scroll projects left">&#10094;</button><div class="marquee" id="marquee" aria-label="Project screenshot gallery"><div class="track" id="track">
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/zukaz/01.jpg" alt="Zukaz screenshot 01" loading="lazy"><img src="assets/projects/zukaz/02.jpg" alt="Zukaz screenshot 02" loading="lazy"><img src="assets/projects/zukaz/03.jpg" alt="Zukaz screenshot 03" loading="lazy"><img src="assets/projects/zukaz/04.jpg" alt="Zukaz screenshot 04" loading="lazy"><img src="assets/projects/zukaz/05.jpg" alt="Zukaz screenshot 05" loading="lazy"><img src="assets/projects/zukaz/06.jpg" alt="Zukaz screenshot 06" loading="lazy"><img src="assets/projects/zukaz/07.jpg" alt="Zukaz screenshot 07" loading="lazy"><img src="assets/projects/zukaz/08.jpg" alt="Zukaz screenshot 08" loading="lazy"></div><span class="kind">LOCATION · GEO-FENCING</span></div><div class="project-info"><h3>Zukaz</h3><p>Location-based offers, coupons, maps, geofencing and a companion Hunter app.</p><div class="stack">JAVA · GOOGLE MAPS · MVVM</div><span class="image-count">8 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/verimoto/01.jpg" alt="Verimoto screenshot 01" loading="lazy"><img src="assets/projects/verimoto/03.jpg" alt="Verimoto screenshot 03" loading="lazy"><img src="assets/projects/verimoto/04.jpg" alt="Verimoto screenshot 04" loading="lazy"></div><span class="kind">MOBILE · DOCUMENTS</span></div><div class="project-info"><h3>Verimoto</h3><p>Vehicle-loan document verification with camera, GPS, ID scanning, barcode scanning and ANPR.</p><div class="stack">KOTLIN · CAMERA · ZXING · ANPR</div><span class="image-count">3 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/gameon/01.png" alt="Game On screenshot 01" loading="lazy"><img src="assets/projects/gameon/02.png" alt="Game On screenshot 02" loading="lazy"><img src="assets/projects/gameon/03.png" alt="Game On screenshot 03" loading="lazy"><img src="assets/projects/gameon/04.png" alt="Game On screenshot 04" loading="lazy"></div><span class="kind">SOCIAL · SPORTS</span></div><div class="project-info"><h3>Game On</h3><p>Helps sports fans find nearby venues showing games and connect with fans sharing their interests.</p><div class="stack">ANDROID · MAPS · RETROFIT · FCM</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/envi/01.jpg" alt="ENVi screenshot 01" loading="lazy"><img src="assets/projects/envi/02.jpg" alt="ENVi screenshot 02" loading="lazy"><img src="assets/projects/envi/03.jpg" alt="ENVi screenshot 03" loading="lazy"><img src="assets/projects/envi/04.jpg" alt="ENVi screenshot 04" loading="lazy"></div><span class="kind">AUTOMOTIVE · SERVICES</span></div><div class="project-info"><h3>ENVi</h3><p>Car waxing service application for detailers and car owners, with maps and cloud messaging.</p><div class="stack">ANDROID · GOOGLE MAPS · GCM</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/catstacam/01.png" alt="Catstacam screenshot 01" loading="lazy"><img src="assets/projects/catstacam/02.png" alt="Catstacam screenshot 02" loading="lazy"><img src="assets/projects/catstacam/03.png" alt="Catstacam screenshot 03" loading="lazy"><img src="assets/projects/catstacam/04.png" alt="Catstacam screenshot 04" loading="lazy"></div><span class="kind">WEARABLE · CAMERA</span></div><div class="project-info"><h3>Catstacam</h3><p>Android watch camera experience capturing photos from a cat's point of view.</p><div class="stack">CAMERA API · GOOGLE DRIVE · WATCH</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/stevie/01.png" alt="Stevie screenshot 01" loading="lazy"><img src="assets/projects/stevie/02.png" alt="Stevie screenshot 02" loading="lazy"><img src="assets/projects/stevie/03.png" alt="Stevie screenshot 03" loading="lazy"><img src="assets/projects/stevie/04.png" alt="Stevie screenshot 04" loading="lazy"></div><span class="kind">MEDIA · 360° VIDEO</span></div><div class="project-info"><h3>Stevie</h3><p>Fan application for Cronulla Sharks with 360-degree video and social image sharing.</p><div class="stack">ANDROID · FACEBOOK · 360° VIDEO</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/manly_parking/01.jpg" alt="Manly Parking screenshot 01" loading="lazy"><img src="assets/projects/manly_parking/02.jpg" alt="Manly Parking screenshot 02" loading="lazy"><img src="assets/projects/manly_parking/03.jpg" alt="Manly Parking screenshot 03" loading="lazy"><img src="assets/projects/manly_parking/04.jpg" alt="Manly Parking screenshot 04" loading="lazy"></div><span class="kind">MOBILITY · PARKING</span></div><div class="project-info"><h3>Manly Parking</h3><p>Mobile parking-session experience for Manly Council with map UI and backend integration.</p><div class="stack">JAVA · VOLLEY · JSON · MAPS</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/anpr/01.png" alt="Automatic Number Plate Recognition screenshot 01" loading="lazy"><img src="assets/projects/anpr/02.png" alt="Automatic Number Plate Recognition screenshot 02" loading="lazy"><img src="assets/projects/anpr/03.png" alt="Automatic Number Plate Recognition screenshot 03" loading="lazy"><img src="assets/projects/anpr/04.png" alt="Automatic Number Plate Recognition screenshot 04" loading="lazy"></div><span class="kind">WEARABLE · BLUETOOTH</span></div><div class="project-info"><h3>Automatic Number Plate Recognition</h3><p>Google Glass parking-inspector solution with Bluetooth communication to a mobile device.</p><div class="stack">GOOGLE GLASS · BLUETOOTH · ANDROID</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/geople/01.png" alt="Geople screenshot 01" loading="lazy"><img src="assets/projects/geople/02.png" alt="Geople screenshot 02" loading="lazy"><img src="assets/projects/geople/03.png" alt="Geople screenshot 03" loading="lazy"><img src="assets/projects/geople/04.png" alt="Geople screenshot 04" loading="lazy"><img src="assets/projects/geople/05.png" alt="Geople screenshot 05" loading="lazy"><img src="assets/projects/geople/06.png" alt="Geople screenshot 06" loading="lazy"><img src="assets/projects/geople/07.png" alt="Geople screenshot 07" loading="lazy"><img src="assets/projects/geople/08.png" alt="Geople screenshot 08" loading="lazy"></div><span class="kind">GPS · WORKFORCE</span></div><div class="project-info"><h3>Geople</h3><p>GPS-based workforce management with background polling, offline storage, media capture and web portal.</p><div class="stack">ANDROID · GPS · OFFLINE STORAGE</div><span class="image-count">8 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/supersafe/01.png" alt="Supersafe screenshot 01" loading="lazy"><img src="assets/projects/supersafe/02.png" alt="Supersafe screenshot 02" loading="lazy"><img src="assets/projects/supersafe/03.png" alt="Supersafe screenshot 03" loading="lazy"><img src="assets/projects/supersafe/04.png" alt="Supersafe screenshot 04" loading="lazy"></div><span class="kind">FLEET · TELEMATICS</span></div><div class="project-info"><h3>Supersafe</h3><p>Vehicle tracking and monitoring with location, speed, fuel, seat occupancy, history and alerts.</p><div class="stack">ANDROID · GOOGLE MAPS · TRACKING</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/marketinfo/01.png" alt="MarketInfo screenshot 01" loading="lazy"><img src="assets/projects/marketinfo/02.png" alt="MarketInfo screenshot 02" loading="lazy"><img src="assets/projects/marketinfo/03.png" alt="MarketInfo screenshot 03" loading="lazy"><img src="assets/projects/marketinfo/04.png" alt="MarketInfo screenshot 04" loading="lazy"></div><span class="kind">J2ME · AGRI INFO</span></div><div class="project-info"><h3>MarketInfo</h3><p>Mobile application showing daily agricultural product prices across markets.</p><div class="stack">J2ME · HTTP · MOBILE UI</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+<article class="project"><div class="project-cover"><div class="project-images"><img src="assets/projects/geonotify/01.png" alt="GeoNotify screenshot 01" loading="lazy"><img src="assets/projects/geonotify/02.png" alt="GeoNotify screenshot 02" loading="lazy"><img src="assets/projects/geonotify/03.png" alt="GeoNotify screenshot 03" loading="lazy"><img src="assets/projects/geonotify/04.png" alt="GeoNotify screenshot 04" loading="lazy"></div><span class="kind">PERSONAL APP · GEOFENCE</span></div><div class="project-info"><h3>GeoNotify</h3><p>Geofence reminder application that notifies users when entering or exiting a saved location.</p><div class="stack">ANDROID · LOCATION API · NOTIFICATIONS</div><span class="image-count">4 SCREENSHOTS</span></div></article>
+</div></div><button class="gallery-arrow right" id="galleryNext" aria-label="Scroll projects right">&#10095;</button></div>
+<div class="wrap"><div class="project-bottom"><a href="#profile">↑ BACK TO PROFILE</a><span>12 PROJECTS · 55 SCREENSHOTS</span></div></div>
+</section>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size project screenshot"><button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button><button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button><img id="lightboxImage" alt="Full-size project screenshot"><button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button><div class="lightbox-caption" id="lightboxCaption"></div><div class="lightbox-counter" id="lightboxCounter"></div></div>
+<footer class="site-footer"><div class="wrap"><a class="footer-portfolio" href="#projects">VIEW PROJECT PORTFOLIO ↓</a><span>© <span id="year"></span> RAMPRASAD RANGANATHAN · SENIOR ANDROID & BACKEND ENGINEER</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const viewport=document.getElementById('marquee');
+document.getElementById('galleryPrev').addEventListener('click',()=>viewport.scrollBy({left:-Math.max(280,viewport.clientWidth*.8),behavior:'smooth'}));
+document.getElementById('galleryNext').addEventListener('click',()=>viewport.scrollBy({left:Math.max(280,viewport.clientWidth*.8),behavior:'smooth'}));
+const lightbox=document.getElementById('lightbox'),lightboxImage=document.getElementById('lightboxImage'),lightboxCaption=document.getElementById('lightboxCaption'),lightboxCounter=document.getElementById('lightboxCounter');
+const galleryImages=Array.from(document.querySelectorAll('.project-images img'));
+let activeImageIndex=0;
+function showLightboxImage(index){
+  if(!galleryImages.length)return;
+  activeImageIndex=(index+galleryImages.length)%galleryImages.length;
+  const img=galleryImages[activeImageIndex], project=img.closest('.project');
+  lightboxImage.src=img.currentSrc||img.src;lightboxImage.alt=img.alt;
+  lightboxCaption.textContent=project.querySelector('h3').textContent+' · '+img.alt;
+  lightboxCounter.textContent=(activeImageIndex+1)+' / '+galleryImages.length;
+}
+galleryImages.forEach((img,index)=>{img.addEventListener('click',()=>{showLightboxImage(index);lightbox.classList.add('open');document.body.style.overflow='hidden';});img.addEventListener('error',()=>{img.style.opacity='.15';img.parentElement.style.background='#e8edf4';});});
+function moveLightbox(step){showLightboxImage(activeImageIndex+step)}
+function closeLightbox(){lightbox.classList.remove('open');lightboxImage.removeAttribute('src');document.body.style.overflow='';}
+document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+document.getElementById('lightboxPrev').addEventListener('click',()=>moveLightbox(-1));
+document.getElementById('lightboxNext').addEventListener('click',()=>moveLightbox(1));
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});
+document.addEventListener('keydown',e=>{if(!lightbox.classList.contains('open'))return;if(e.key==='Escape')closeLightbox();if(e.key==='ArrowLeft')moveLightbox(-1);if(e.key==='ArrowRight')moveLightbox(1);});
+let touchStartX=0;lightbox.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].screenX},{passive:true});lightbox.addEventListener('touchend',e=>{const delta=e.changedTouches[0].screenX-touchStartX;if(Math.abs(delta)>55)moveLightbox(delta<0?1:-1)},{passive:true});
+</script>
+</body></html>
